@@ -21,6 +21,7 @@ Requires(post): rpm-helper
 Requires(preun): rpm-helper
 Requires(pre): coreutils
 
+BuildRequires:	make
 %description
 Tcron integrates 'cron' with the ATX power-up capability.
 It can invoke multiple cron jobs and switch the computer on
