@@ -1,6 +1,6 @@
 %define name tcron
 %define version 0.5.3
-%define release 7
+%define release 8
 
 %define major 0
 %define libname %mklibname %name %major
