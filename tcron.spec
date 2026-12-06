@@ -56,8 +56,8 @@ tcron library.
 
 %prep
 %setup -q
-%patch0 -p0 -b .orig
-%patch1 -p0 -b .devrtc
+%patch 0 -p0 -b .orig
+%patch 1 -p0 -b .devrtc
 
 %build
 %make prefix=%_prefix TCRONTAB_AP_LIB=%_libdir 
